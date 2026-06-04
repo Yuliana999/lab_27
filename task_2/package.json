@@ -1,0 +1,13 @@
+{
+  "name": "lab27-task2",
+  "version": "1.0.0",
+  "description": "Лабораторна робота 27 - Завдання 2",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "mongoose": "^7.5.0"
+  }
+}
